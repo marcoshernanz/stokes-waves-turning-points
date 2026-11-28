@@ -504,6 +504,7 @@ def verify_subspace(vrows, lam, garr, Hc, delta, e_v, e_lam, mu0, mu1, Vk, Vp, L
     # pinned columns: P Bcal Vbar_i, exactly
     pin = []
     rem_pin = 0.0
+    kpin = 0
     for i in range(K):
         B1, B2 = ops.Bcal(Fk[i], Fp[i])
         ck = -(g * B2)
@@ -524,6 +525,7 @@ def verify_subspace(vrows, lam, garr, Hc, delta, e_v, e_lam, mu0, mu1, Vk, Vp, L
         for m in range(mcut + 1, len(cols)):
             hi += float((cols[m].sup() * ww).sum() * mr.up(4 * R + 16)) / theta[i]
         rem_pin = mr.fmax(rem_pin, hi)
+        kpin = max(kpin, len(cols))
         pin.append(cols[: mcut + 1])
 
     # norms of the kept orders of W_B and of the orders of Lambar, for the products above mcut
@@ -555,7 +557,10 @@ def verify_subspace(vrows, lam, garr, Hc, delta, e_v, e_lam, mu0, mu1, Vk, Vp, L
         for b in range(mcut + 1):
             if a + b > mcut:
                 rem += nLam_m[a] * nWB[b]
-    rem = rem * (1 + 64 * U)
+    # remA, remB, rem_pin and the sum above are accumulated in double precision.  No chain of
+    # roundings through them is longer than nrem, and up(nrem) covers nrem roundings.
+    nrem = (len(g_v) + len(gl_v) + 2) * (dw + 3) + kpin + (pe + 1) * (mcut + 1) + 16
+    rem = rem * mr.up(nrem)
     out.update(rem=rem, remA=remA, remB=remB, rem_pin=rem_pin)
 
     # assemble the kept orders: finite rows (|n| <= N) and tail rows (N < |n| <= R)

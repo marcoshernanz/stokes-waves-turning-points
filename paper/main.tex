@@ -1,3 +1,4 @@
+\pdfoutput=1
 % Build: latexmk (settings in .latexmkrc; the PDF is build/main.pdf). Appearance is in preamble.tex.
 % Figures: figures/make_figures.py (reads data/bounds_b and data/bloch_p). Numbers and tables: make_tables.py (reads
 % data/summary_b.json, data/anti_b.json, data/bounds_b, data/bounds_p, data/bounds_q and data/bloch_p) writes
@@ -72,7 +73,7 @@
 
 A Stokes wave is a periodic wave of permanent form that travels at a constant speed on the surface of an
 incompressible, irrotational fluid of infinite depth under gravity. For a fixed wavelength the Stokes waves of small
-height form a one-parameter family that bifurcates from the flat surface \citep{levicivita1925}. Global
+height form a one-parameter family that bifurcates from the flat surface \citep{nekrasov1921,levicivita1925}. Global
 bifurcation theory continues this family to a connected set that reaches, in a suitable sense, a highest wave
 with a corner of $120$ degrees at the crest \citep{keady1978,toland1978,amick1982,plotnikov2002}. The survey of
 \citet{haziot2022} describes the theory and its open problems.
@@ -121,7 +122,7 @@ intervals of the branch that approach the highest wave. \Citet{hur2008} report t
 proved the instability of large Stokes waves under the assumption of no secondary bifurcation and refer to a paper
 in preparation, which we have not found. We prove that every wave of the
 curve beyond the first maximum of the energy is linearly unstable with respect to perturbations of the same period,
-and that the linearized equations have at least $j$ real positive eigenvalues after the $j$th critical point of the
+and that the linearized equations have at least $j$ real positive eigenvalues, counted with geometric multiplicity, after the $j$th critical point of the
 energy (\cref{thm:instability}). On the curve the absence of secondary bifurcations of waves of the same period
 is part of \cref{thm:odd}. The proof of \cref{thm:instability} needs no further computation. It rests on two identities that connect
 the linearized water wave problem with the linearization of the equation of \citet{babenko1987}
@@ -180,10 +181,10 @@ height, \citet{toland1978} the highest wave, and \citet{amick1982} and \citet{pl
 Stokes on its corner. \Citet{toland1996} reviews this theory in terms of the equation of Nekrasov. The equation we
 use was found by \citet{babenko1987} and is the Euler--Lagrange equation of a functional \citep{dyachenko1996,
 buffoni2000a}. \Citet{buffoni2000a,buffoni2000b} developed its regularity theory and its global analytic bifurcation
-theory, presented in the book of \citet{buffoni2003}, and \citet{shargorodsky2003} characterized the regular solutions. The
+theory, presented in the book of \citet{buffoni2003}, and \citet{shargorodsky2003} characterized the regular solutions. \Citet{buffoni2000a} proved that near the flat surface the branches of Stokes waves that bifurcate from it have no turning points and no bifurcations to waves of a multiple of the period. \Citet[Thm.~4.3]{buffoni2000b} proved that on the primary branch the kernel of the linearization on odd functions is spanned by the derivative of the wave, so that no waves without symmetry bifurcate from it. The
 relation between the Morse index and the approach to the highest wave goes back to \citet{plotnikov1992}, and
-\citet{shargorodsky2013} made it quantitative. None of these works decides the nature of a singular point of the
-primary branch.
+\citet{shargorodsky2013} made it quantitative. None of these works decides whether a singular point of the
+primary branch is a turning point.
 
 The extrema of the speed and the energy were found numerically by \citet{longuethiggins1975} and explained
 asymptotically by \citet{longuethiggins1977,longuethiggins1978}. \Citet{tanaka1983} observed that a
@@ -193,7 +194,7 @@ the oscillations of the speed over many orders of magnitude of the distance to t
 \citep{dyachenko2016,lushnikov2017,dyachenko2023}. Several recent stability results are conditional on the
 structure that these computations show. \Citet{dyachenko2025} relate the bifurcations of unstable eigenvalues to
 the critical points of the energy under assumptions on the kernel of the linearization, \citet{dyachenko2026} derive criteria and normal forms for the bifurcations of the spectrum at
-the extrema of the speed, at the period doubling points and at the extrema of the energy, and \citet{korotkevich2023}, \citet{korotkevich2025} and \citet{deconinck2023} study
+the extrema of the speed, at the period doubling points and at the extrema of the energy, and \citet{dyachenko2023c}, \citet{korotkevich2023}, \citet{korotkevich2025} and \citet{deconinck2023} study
 the corresponding instabilities numerically. \Citet{aghayev2026} show for finite depth, under assumptions on the kernel of the linearization and two further nondegeneracy conditions, that real unstable eigenvalues for perturbations of the same period can bifurcate from zero only at a critical point of the energy. Our theorems
 establish the critical points and the kernel of the linearization for the first \nfoldsword{} folds, which are facts of
 the kind that such results take as hypotheses.
@@ -514,9 +515,9 @@ always in the kernel of $L$, and it is odd.
 \end{theorem}
 
 Thus no solutions of the same period bifurcate from the curve below the height $\Hend$, symmetric or not, and the
-alternative between a turning point and a crossing is decided for all singular points in this range. The
+alternative between a turning point and a crossing is decided for all singular points in this range. The first sentence of part (a) also follows from \cref{thm:branch}(a), \cref{prop:graph} and a theorem of \citet[Thm.~4.3]{buffoni2000b}. For every nonzero even solution with $\lambda>0$ and $w(0)<\lambda/2$ for which $w$ is nonincreasing on $[0,\pi]$ and the parametrization of the surface is injective, they prove that the kernel of $L$ on odd functions is spanned by $w'$ and that $L$ has no negative eigenvalues on odd functions. The
 computer-assisted step of \cref{thm:odd} is a bound for a bordered form of $L$ on odd functions on every disc of the
-chain (\cref{prop:odd}), evaluated by the program \texttt{stokes/odd.py}. The proof is in \cref{sec:odd}.
+chain (\cref{prop:odd}), evaluated by the program \texttt{stokes/odd.py}. With a continuation in $H$ it gives a second proof of the first sentence of part (a). The proof is in \cref{sec:odd}.
 \Cref{thm:morse,thm:odd} are consistent with the theorem of \citet{plotnikov1992}, in the form of
 \citet{buffoni2000b} for periodic waves, that the Morse index is unbounded
 as the highest wave is approached. For perturbations whose period is a multiple of that of the wave the index
@@ -719,7 +720,7 @@ from the symmetries do not occur for these exponents.
           such that for every exponent $\mu\in I$, \cref{eq:spec} at $(w_H,\lambda(H))$ has an eigenvalue with positive real part and the
           Bloch exponent $\mu$.
     \item For every $\blochrho\le H\le\blochreach$, \cref{eq:spec} at $(w_H,\lambda(H))$ has an eigenvalue $\alpha$
-          with $\operatorname{Re}\alpha\ge\blochgrowthmin$ whose Bloch exponent is an integer multiple of $1/64$.
+          whose real part is at least $\blochgrowthmin$ and whose Bloch exponent is an integer multiple of $1/64$.
           The exponent is constant on each of the $\blochnintervals$ intervals of \cref{tab:bloch}, which cover
           $[\blochrho,\blochreach]$, and the table gives a lower bound for $\operatorname{Re}\alpha$ on each of
           them.
@@ -863,7 +864,7 @@ parameter and $x=(v,\lambda)\in\XC$ as the unknown. Let $\ell(g)=g(0)-g(\pi)$ an
   \Phi(x;H) = \bigl(F(v,\lambda;H),\,\ell(v)-1\bigr).
   \label{eq:system}
 \end{equation}
-The map $\Phi(\cdot\,;H)\colon\XC\to\YC$ is a polynomial of degree two for every complex $H$. If $\Phi(v,\lambda;H)=0$ with real
+For every complex $H$ the map $\Phi(\cdot\,;H)$ from $\XC$ to $\YC$ is a polynomial of degree two. If $\Phi(v,\lambda;H)=0$ with real
 $v$, $\lambda$ and $H\neq0$, then $\tilde w=Hv$ solves \cref{eq:babenkoz}, and $w=\tilde w\circ u_h^{-1}$ is an even $C^1$
 solution of \cref{eq:babenko} with $w(0)-w(\pi)=H$. For $H=0$ the equation is linear, and its solution near
 $\lambda=1$ is $v=\cos(u_h)/2$. The derivative of $\Phi$ with respect to $x$ is the bordered operator
@@ -1051,7 +1052,7 @@ $\abs{t}\le1$, and since $\hat W^{-1}-R=(R\hat W)^{-1}(1-R\hat W)R$,
   \label{prop:disc}
   Let $\eta,\delta,\bar x,\bar a$ be as above with $2hk_0>1$. Let $\beta$ be an upper bound for the supremum over
   $\abs{t}\le1$ of the right side of \cref{eq:beta}, let $\gamma$ and $\varepsilon$ be upper bounds for the numbers of
-  \cref{eq:gamma} and \cref{lem:tail}, and let $b$ and $e$ be given by \cref{eq:be} with numbers \cref{eq:fb} that
+  \cref{eq:gamma} and \cref{lem:tail}, and let $b$ and $e$ be given by \cref{eq:be} with numbers as in \cref{eq:fb} that
   satisfy $\varepsilon_R<1$. Suppose that $\varepsilon_*=\max(1,e)\varepsilon<1$, which implies $\varepsilon_a\le\varepsilon<1$. Let $\kappa$ be the bound of \cref{lem:block}, and suppose
   $2\kappa^2\beta\gamma<1$. Let $r_{\min}$ be a number with $r_-\le r_{\min}$, where $r_-$ is the radius of \cref{lem:nk}, and let $r_{\max}<1/(\kappa\gamma)$ with
   $r_{\min}\le r_{\max}$. Then for every complex $t$ with $\abs{t}\le1$ there is a unique
@@ -1439,7 +1440,7 @@ $\abs{t}\le1$.
   \]
   Hence the operator $W^\circ$ formed with $G^\circ$ in place of $\hat G^\circ(t)$ is invertible. Let $k_1,k_2$ be odd
   elements of the kernel of $L$ in $H^1(\T)$. They are smooth (\cref{sec:chain}), so $g_i=k_i\circ u_h$ belongs to
-  $X^\circ$, and $G^\circ g_i=0$ by \cref{eq:Go}. Then $(\ell^\circ(g_1)g_2-\ell^\circ(g_2)g_1,0)$ is in the kernel of
+  $X^\circ$, and $G^\circ g_i=0$ by \cref{eq:Go}. Then $(\ell^\circ(g_1)g_2-\ell^\circ(g_2)g_1,0)$ lies in the kernel of
   this invertible operator, so this combination vanishes. If $\ell^\circ(g_1)=0$, then $(g_1,0)$ itself is in the
   kernel and $g_1=0$. In both cases $k_1$ and $k_2$ are linearly dependent. Differentiating \cref{eq:babenko} in $u$ shows
   $Lw_H'=0$, and $w_H'\neq0$ for $H>0$.
@@ -1765,7 +1766,7 @@ By \cref{lem:identities}(a) this is an isomorphism of $H^1\times H^1$.
     \alpha\varphi-\alpha U\mathcal{H}\vartheta=U\abs{D}(U\vartheta)-\mathfrak{b}\vartheta .
   \]
   Applying $\mathcal{H}$ to the first equation of \cref{eq:spec2} gives
-  $\alpha\mathcal{H}\vartheta=-\varphi'-\abs{D}(U\vartheta)$, and the claim follows.
+  $\alpha\mathcal{H}\vartheta=-\varphi'-\abs{D}(U\vartheta)$, which proves the claim.
 \end{proof}
 
 \Cref{eq:lin} follows from the kinematic and the Bernoulli conditions at the surface. In the frame of the wave
@@ -2235,7 +2236,7 @@ at each of them. These intervals and those of \cref{tab:folds,tab:energy} are di
 \cref{thm:anti}(c).
 
 For each parity the operators $L(H)$ on antiperiodic functions form an analytic family of self-adjoint operators
-with compact resolvent. Indeed, the difference of $L$ and $q^{1/2}\abs{D}q^{1/2}$, with $q=\lambda-2w>0$, is
+with compact resolvent. Indeed, the difference of $L$ and $q^{1/2}\abs{D}q^{1/2}$, where $q=\lambda-2w>0$, is
 bounded and symmetric by the argument of \cref{sec:chain}, which uses only the inequality
 $\abs{\abs{j}-\abs{k}}\le\abs{j-k}$ and therefore applies to half-integer frequencies. The operator
 $q^{1/2}\abs{D}q^{1/2}$ with domain $H^1_{\mathrm{a}}$ is self-adjoint and positive with compact resolvent. Hence
@@ -2687,7 +2688,7 @@ the moduli of those of the discriminant.
 \subsection{Proofs of \texorpdfstring{\cref*{thm:bloch,cor:unstable}}{Theorem 8 and Corollary 3}}
 
 The program \texttt{stokes/bloch\_run.py} checks the hypotheses of \cref{lem:plain} for the discs in the variable
-$u$ described in \cref{sec:computation}. On each of them the wave of \cref{thm:branch} is therefore known up to
+$u$ described in \cref{sec:computation-bloch}. On each of them the wave of \cref{thm:branch} is therefore known up to
 the radius $r_{\min}$ of the disc. A disc $H=\eta+\delta t$ for \cref{prop:subspace} is contained in one of these
 discs. The program restricts the polynomial of that disc to it by a substitution in ball arithmetic and
 drops small coefficients, whose norms it adds to the initial values $e_v=r_{\min}$ and $e_\lambda=r_{\min}/\theta$.
@@ -3023,7 +3024,7 @@ precision numbers, and the values $h=\hstrip$ and $\varrho_0=0.9$ stand for the 
 
 Along the curve of Stokes waves on deep water that bifurcates from the flat surface, the speed is not a monotone
 function of the height. The part of this curve up to the height $\Hend$ is the initial part of the primary branch of the global analytic theory. Its singular points after the bifurcation point are \nfoldsword{} folds, with the alternation of maxima and minima
-of the speed and of the energy that computations show \citep{longuethiggins1975,dyachenko2016,korotkevich2023,dyachenko2023,deconinck2024}, and no waves of the same period branch off from it below this height. Beyond the first maximum of the energy the waves of this part are linearly unstable with
+of the speed and of the energy that computations show \citep{dyachenko2016,korotkevich2023,dyachenko2023,deconinck2024}, and no waves of the same period branch off from it below this height. Beyond the first maximum of the energy the waves of this part are linearly unstable with
 respect to perturbations of their own period, and beyond the first period doubling point with respect to
 perturbations of twice their period, with a lower bound for the number of real unstable eigenvalues that grows along the curve. At and below the first period doubling point every wave of positive height has an unstable eigenvalue for a perturbation of a longer period,
 so every wave of positive height on this part is linearly unstable. The construction of the curve rests on a fixed conformal change of variable that reduces the loss of analyticity of the computed waves near the highest wave to a logarithmic one and on an a posteriori argument on complex discs of the height, which makes the folds regular
@@ -3155,7 +3156,7 @@ The programs and the data are deposited in the repository
 \begin{center}
   \depositaddress
 \end{center}
-and this text describes its commit \depositcommit. The commit after it adds the source and the PDF of this text and changes no other file.
+and this text describes its commit \depositcommit. The commits after it add the source and the PDF of this text and change no program and no file of the directory \texttt{data}.
 The certificates, the files with the bounds for each disc and the summaries are part of the repository. The certificates take about $70$
 megabytes and are in the directories \texttt{data/certs\_a},
 \texttt{data/certs\_b}, \texttt{data/certs\_p} and \texttt{data/certs\_q}. The directories \texttt{data/certs\_a}, \texttt{data/certs\_p} and \texttt{data/certs\_q} hold $102$, $8$ and $5$ certificates, of which the bounds use $100$, $6$ and $2$. The file

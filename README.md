@@ -12,7 +12,7 @@ $3.4 \times 10^{-14}$ of the highest wave:
 
 - **Folds.** At positive heights the speed has ten critical points. They are folds, and no other waves of the
   same period bifurcate.
-- **Energy.** The energy has ten critical points, in alternation with those of the speed.
+- **Energy.** At positive heights the energy has ten critical points, in alternation with those of the speed.
 - **Instability.** Every wave beyond the first maximum of the energy is linearly unstable to perturbations of its
   own period, with at least one real growth rate, counted with multiplicity, for each critical point of the energy
   at a smaller positive height.
@@ -45,7 +45,9 @@ export PYTHONPATH=.
 ```
 
 The rigorous matrix product `stokes/kernel.c` is compiled on first use with the C compiler of the
-system. `experiments/test_kernel.py` tests it against exact rational arithmetic.
+system, called as `cc`, or with the compiler named in the environment variable `STOKES_CC`. The
+runs of the paper used Apple clang 21 on macOS (arm64), and no other compiler or system was tried.
+`experiments/test_kernel.py` tests the compiled product against exact rational arithmetic.
 
 ## Checks
 

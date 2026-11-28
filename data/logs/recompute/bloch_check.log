@@ -1,0 +1,26 @@
+# 2026-11-17 23:25:45 bloch chain commit bb63265112ba5496c1432053c1d8850a8bd669b2 stokes 0199e623ac6ca65495edd84cb56d50a963d70d05
+  certs_p disc 1 linked to certs_p disc 0 at H = 0.150825: distance 1.54e-21 + 1.85e-18 <= 2.09e-02
+  certs_p disc 2 linked to certs_p disc 1 at H = 0.407781: distance 1.26e-20 + 4.27e-18 <= 8.10e-03
+  certs_p disc 3 linked to certs_p disc 2 at H = 0.589088: distance 4.00e-20 + 1.03e-17 <= 3.07e-03
+  certs_p disc 4 linked to certs_p disc 3 at H = 0.703043: distance 6.63e-20 + 2.53e-17 <= 1.13e-03
+  certs_q disc 4 linked to certs_p disc 3 at H = 0.703046: distance 6.66e-20 + 2.53e-17 <= 1.13e-03
+  certs_q disc 5 linked to certs_p disc 4 at H = 0.771616: distance 1.48e-16 + 3.19e-14 <= 4.13e-04
+  certs_p disc 5 linked to certs_p disc 4 at H = 0.772495: distance 6.59e-20 + 3.19e-14 <= 3.88e-04
+chain: 8 discs carry one curve that starts at H = 0
+# 2026-11-18 00:13:59 bloch check commit bb63265112ba5496c1432053c1d8850a8bd669b2 stokes 0199e623ac6ca65495edd84cb56d50a963d70d05
+small disc: rho = 0.09375, r = 2.907e-15, D(t)/t^9 <= -1.015e-10
+36 intervals of 36 reach H = 0.811367500000 (target 0.81): ok
+smallest lower bound of the growth rate on the intervals: 9.726e-04
+# 2026-11-26 18:43:39 bloch chain commit 7f44a9003a7d8e5a78c9888b1cf53cc8665c0744 stokes 485f708a0a105f11b81842d9a8ef7054377feede
+  certs_p disc 1 linked to certs_p disc 0 at H = 0.150825: distance 1.54e-21 + 1.85e-18 <= 2.09e-02
+  certs_p disc 2 linked to certs_p disc 1 at H = 0.407781: distance 1.26e-20 + 4.27e-18 <= 8.10e-03
+  certs_p disc 3 linked to certs_p disc 2 at H = 0.589088: distance 4.00e-20 + 1.03e-17 <= 3.07e-03
+  certs_p disc 4 linked to certs_p disc 3 at H = 0.703043: distance 6.63e-20 + 2.53e-17 <= 1.13e-03
+  certs_q disc 4 linked to certs_p disc 3 at H = 0.703046: distance 6.66e-20 + 2.53e-17 <= 1.13e-03
+  certs_q disc 5 linked to certs_p disc 4 at H = 0.771616: distance 1.48e-16 + 3.19e-14 <= 4.13e-04
+  certs_p disc 5 linked to certs_p disc 4 at H = 0.772495: distance 6.59e-20 + 3.19e-14 <= 3.88e-04
+chain: 8 discs carry one curve that starts at H = 0
+# 2026-11-26 19:49:14 bloch check commit 7f44a9003a7d8e5a78c9888b1cf53cc8665c0744 stokes 485f708a0a105f11b81842d9a8ef7054377feede
+small disc: rho = 0.09375, r = 2.907e-15, D(t)/t^9 <= -1.015e-10
+36 intervals of 36 reach H = 0.811367500000 (target 0.81): ok
+smallest lower bound of the growth rate on the intervals: 9.726e-04

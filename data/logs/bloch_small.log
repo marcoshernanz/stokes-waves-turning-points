@@ -1,0 +1,6 @@
+  Taylor polynomial of the subspace: degree 40, 795s, wave modes 31
+  [32s] beta_c=5.934e-21 beta=1.378e-16 eps_a=9.93e-02 |a|=1.00 |psi|=1.06 |Lam|=1.382 |V|=4.59 eps=0.2306 eta=3.00e-17 gamma=3.1
+  [3s] finite block 648: rem=5.37e-05 z=2.017e-01 (z_m: 5e-13 5e-13 3e-13 1e-13 2e-01 1e-02 7e-04 1e-04 5e-06) nR=15.39 e21=0.051 n21R=0.059
+  b=19.28 e21'=0.258 sigma=0.2306 kappa=21.10 hNK=3.824e-13 r=2.907e-15
+  discriminant: leading coefficient -1.398561e-10, error 1.17e-17 + 5.25e-102, upper bound of D(t)/t^9 on (0,1]: -1.015e-10
+small: ok=True r=2.906911492380159e-15

@@ -1,0 +1,22 @@
+{
+"index": 99,
+"h": "0x1.999999999999ap-4",
+"Hc": "0x1.c5ccc8929afddp-1",
+"delta": "0x1.9eb4fc0000000p-30",
+"kappa": 0.75,
+"K": 1120,
+"cells": 64,
+"order": 40,
+"prec": 208,
+"ok": true,
+"err": 5.6579478652655054e-33,
+"rem": 6.756475968022762e-25,
+"bad_cells": [],
+"seconds": 10.3,
+"lower": 2.688961538446277e-16,
+"lower_rel": 0.48865637260754546,
+"r_min": 6.383582445681783e-33,
+"cert_sha256": "71396fbc2a2ecd7b53c2951e1458a1c0585e6dddd8500112eabded9ce17515c1",
+"code": "commit bb63265112ba5496c1432053c1d8850a8bd669b2 stokes 0199e623ac6ca65495edd84cb56d50a963d70d05",
+"disc_sha256": "bbad165873b584039c9195ccbb5c3c1157bb945766b32c2c8a1c011f0c14146c"
+}

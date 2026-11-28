@@ -1,0 +1,10 @@
+{
+"chain_seconds": 1505,
+"small_seconds": 850,
+"note": "chain_seconds: sum of the times per disc in data/logs/chain_p.log and chain_q.log; small_seconds: elapsed time of `bloch_run small` (data/logs/bloch_small.log); chains: the chain of discs in u (directory of certificates) that each file of intervals was computed with",
+"chains": {
+"pairs_a.jsonl": "certs_p",
+"pairs_b.jsonl": "certs_p",
+"pairs_c.jsonl": "certs_q"
+}
+}

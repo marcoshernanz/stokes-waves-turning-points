@@ -1,0 +1,122 @@
+[
+{
+"chain": "certs_p",
+"disc": 0,
+"Hc": 0.0,
+"delta": 0.182611882686615,
+"cert_sha256": "b5f119743f612005e2518d4bb0d9da53fd63a9e17be6e8dad97377f6a5cb6a04",
+"disc_sha256": "cf6cc55ce30903b8dbaeba03dbad575b35bbff3f7d032033ea13288caa7054b0"
+},
+{
+"chain": "certs_p",
+"disc": 1,
+"Hc": 0.2724838343222935,
+"delta": 0.15344616770744324,
+"cert_sha256": "8181aab8d8f9d9b3da207dea452c40e3e14c8ccf7c1e0d934a9a9388f9f1e7a0",
+"disc_sha256": "75ad22d2987db39627cd1345dada81238d5fda4a3d37960051e0c9cbb1c4a07f",
+"linked_to": [
+"certs_p",
+0
+],
+"Hm": "0x1.34e39e9469674p-3",
+"dist": 1.537811298700858e-21,
+"r_min_A": 1.8540124692520558e-18,
+"r_max": 0.02092498573401281
+},
+{
+"chain": "certs_p",
+"disc": 2,
+"Hc": 0.4943603506675069,
+"delta": 0.10472836345434189,
+"cert_sha256": "960645ca95be26f4849b6388628761073e4e09d9c0a0d896f9774e028a0f1c18",
+"disc_sha256": "2d1d8500c1d2f446217af42919d2ee3d3138ea4df394cd29ebcb45e5773b9fcc",
+"linked_to": [
+"certs_p",
+1
+],
+"Hm": "0x1.a191574f51642p-2",
+"dist": 1.2630446670883682e-20,
+"r_min_A": 4.268614980986669e-18,
+"r_max": 0.008103679706809773
+},
+{
+"chain": "certs_p",
+"disc": 3,
+"Hc": 0.643979090473236,
+"delta": 0.06489130854606628,
+"cert_sha256": "d7baaf9eaa88aafe377bff5c29a5abd4250a22fa66e84d3d2bdbbf9c4afbe8ac",
+"disc_sha256": "b01908316b73ec44f33c4f520d8b25491a102e79bb1ca1ddcb979b2fc158ff39",
+"linked_to": [
+"certs_p",
+2
+],
+"Hm": "0x1.2d9cf98f7247cp-1",
+"dist": 4.0001324628408385e-20,
+"r_min_A": 1.0318101719272465e-17,
+"r_max": 0.0030685187448367796
+},
+{
+"chain": "certs_p",
+"disc": 4,
+"Hc": 0.7366481718296269,
+"delta": 0.03943214565515518,
+"cert_sha256": "a7baf45d649a7b2aade80997667cad23ec243a02a6bbdf071afb3d6a37f66c8a",
+"disc_sha256": "ac78485fba542403cdcf3c832a70d8b8b796b6d5679a8a8d80c9b05bd8d44cdd",
+"linked_to": [
+"certs_p",
+3
+],
+"Hm": "0x1.67f547ab8e8b2p-1",
+"dist": 6.626014118850055e-20,
+"r_min_A": 2.5298298757763058e-17,
+"r_max": 0.0011285357233815686
+},
+{
+"chain": "certs_q",
+"disc": 4,
+"Hc": 0.7366481718296269,
+"delta": 0.03942572697997093,
+"cert_sha256": "efe27ecd26d6b3933e6c02dda09eff3078cab4a84bc6d910a767f7f6c3f38a30",
+"disc_sha256": "5f0f84f3d28961808aa421ccf1cc435ac36332624fea41aff382c1f74299e25e",
+"linked_to": [
+"certs_p",
+3
+],
+"Hm": "0x1.67f5b35b8e8b2p-1",
+"dist": 6.657509100679206e-20,
+"r_min_A": 2.5298298757763058e-17,
+"r_max": 0.0011296021907951511
+},
+{
+"chain": "certs_q",
+"disc": 5,
+"Hc": 0.7915322483392516,
+"delta": 0.024380898103117943,
+"cert_sha256": "fa747f8979837ac8fd965182bf160360ce4321b6a2585b5fa45298566604e8b1",
+"disc_sha256": "535b38494ee46e3345581de8eb21e4feec987f99f9a4cb20242c097a8ddf43fc",
+"linked_to": [
+"certs_p",
+4
+],
+"Hm": "0x1.8b113b07034bap-1",
+"dist": 1.4774844386666907e-16,
+"r_min_A": 3.1894370741167535e-14,
+"r_max": 0.0004126040037473398
+},
+{
+"chain": "certs_p",
+"disc": 5,
+"Hc": 0.7931295061357069,
+"delta": 0.024219641461968422,
+"cert_sha256": "734e68052caa6ab419f2209705e3ad5693e597c2d561b96302ee04f849a34fac",
+"disc_sha256": "a76da63d18ea709d46e7cdb92bbaef43d2e1c2f28470c7b44ef6249407eebd05",
+"linked_to": [
+"certs_p",
+4
+],
+"Hm": "0x1.8b847a01030dcp-1",
+"dist": 6.58513521911753e-20,
+"r_min_A": 3.1894370741167535e-14,
+"r_max": 0.00038776876855880284
+}
+]

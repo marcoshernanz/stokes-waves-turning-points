@@ -1,0 +1,17 @@
+    center 8.4s taylor 24.2s  trial delta 5.000e-02 -> 1.826e-01  n_p/n_0 = 2.0e-18  |g_0| = 2 modes 0 |1 - c g_0| = 0.0e+00
+disc 0: Hc = 0 delta = 0.182612 lam = 1.000000000000000 [33s]
+    center 38.4s taylor 33.6s  trial delta 1.265e-01 -> 1.534e-01  n_p/n_0 = 1.9e-18  |g_0| = 2.38 modes 10 |1 - c g_0| = 5.2e-06
+disc 1: Hc = 0.2724838343222935 gap = 6.1384e-01 delta = 1.5345e-01 lam = 1.018735660924958042 [72s]
+    center 38.3s taylor 32.0s  trial delta 9.798e-02 -> 1.047e-01  n_p/n_0 = 1.9e-18  |g_0| = 2.99 modes 23 |1 - c g_0| = 6.9e-06
+disc 2: Hc = 0.4943603506675069 gap = 3.9197e-01 delta = 1.0473e-01 lam = 1.063008979328554204 [71s]
+    center 32.0s taylor 30.5s  trial delta 6.475e-02 -> 6.489e-02  n_p/n_0 = 2.0e-18  |g_0| = 3.92 modes 48 |1 - c g_0| = 5.5e-06
+disc 3: Hc = 0.643979090473236 gap = 2.4235e-01 delta = 6.4891e-02 lam = 1.109156407778662867 [63s]
+    center 34.1s taylor 28.1s  trial delta 4.008e-02 -> 3.943e-02  n_p/n_0 = 2.0e-18  |g_0| = 5.24 modes 92 |1 - c g_0| = 4.6e-06
+disc 4: Hc = 0.7366481718296269 gap = 1.4968e-01 delta = 3.9432e-02 lam = 1.144661326344014629 [62s]
+    center 34.3s taylor 33.8s  trial delta 2.455e-02 -> 2.422e-02  n_p/n_0 = 2.4e-18  |g_0| = 7.1 modes 170 |1 - c g_0| = 3.4e-06
+disc 5: Hc = 0.7931295061357069 gap = 9.3199e-02 delta = 2.4220e-02 lam = 1.168313608182645069 [68s]
+    center 39.0s taylor 35.3s  trial delta 1.518e-02 -> 1.476e-02  n_p/n_0 = 9.5e-19  |g_0| = 9.78 modes 309 |1 - c g_0| = 2.6e-06
+    center 37.2s taylor 35.9s  trial delta 1.476e-02 -> 1.499e-02  n_p/n_0 = 9.2e-19  |g_0| = 9.66 modes 302 |1 - c g_0| = 2.6e-06
+disc 6: Hc = 0.8268796578481542 gap = 5.9448e-02 delta = 1.4989e-02 lam = 1.182240195036391439 [148s]
+    center 32.1s taylor 26.9s  trial delta 9.533e-03 -> 9.564e-03  n_p/n_0 = 2.8e-18  |g_0| = 13.5 modes 399 |1 - c g_0| = 5.8e-05
+disc 7: Hc = 0.848519614962524 gap = 3.7808e-02 delta = 9.5642e-03 lam = 1.190052279309929739 [59s]

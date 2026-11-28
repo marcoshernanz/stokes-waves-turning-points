@@ -1,0 +1,4 @@
+disc 118: ok=True z=3.28e-03 b=8.9 kappa=9.0 pert=1.51e-19 [986.0s]
+disc 123: ok=True z=3.67e-03 b=9.0 kappa=9.0 pert=1.22e-18 [800.4s]
+disc 128: ok=True z=3.28e-03 b=9.1 kappa=9.2 pert=1.12e-17 [1004.3s]
+disc 133: ok=True z=3.13e-03 b=9.4 kappa=9.4 pert=1.10e-16 [1038.5s]

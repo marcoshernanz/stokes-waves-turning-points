@@ -1,0 +1,15 @@
+{
+ "note": "seconds of sleep of the machine inside the elapsed time of the task that wrote the file, from the power log (pmset -g log); written by experiments/pauses.py",
+ "log_from": "2026-11-12 15:18:58",
+ "asleep_seconds": {
+  "bounds_a/ape_0095.json": 11186.0,
+  "bounds_a/apo_0094.json": 12228.8,
+  "bounds_b/ape_0094.json": 4043.0,
+  "bounds_b/ape_0110.json": 1044.0,
+  "bounds_b/ape_0111.json": 22.7,
+  "bounds_b/apo_0093.json": 4043.0,
+  "bounds_b/apo_0104.json": 112.0,
+  "bounds_b/apo_0109.json": 1044.0,
+  "bounds_b/apo_0110.json": 22.6
+ }
+}

@@ -1,0 +1,12 @@
+# 2026-11-17 23:09:03 disc_p 0 commit bb63265112ba5496c1432053c1d8850a8bd669b2 stokes 0199e623ac6ca65495edd84cb56d50a963d70d05
+disc 0: Hc=0 delta=1.826e-01 N=640 ok=True beta0=5.11e-19 |g|=1.02 b=3.4 kappa=3.6 r_min=1.85e-18 r_max=6.77e-02 [21.0s]
+# 2026-11-17 23:09:28 disc_p 1 commit bb63265112ba5496c1432053c1d8850a8bd669b2 stokes 0199e623ac6ca65495edd84cb56d50a963d70d05
+disc 1: Hc=0.272483834322 delta=1.534e-01 N=640 ok=True beta0=6.28e-19 |g|=1.75 b=6.8 kappa=6.8 r_min=4.27e-18 r_max=2.09e-02 [23.0s]
+# 2026-11-17 23:09:53 disc_p 2 commit bb63265112ba5496c1432053c1d8850a8bd669b2 stokes 0199e623ac6ca65495edd84cb56d50a963d70d05
+disc 2: Hc=0.494360350668 delta=1.047e-01 N=640 ok=True beta0=8.55e-19 |g|=2.55 b=12.1 kappa=12.1 r_min=1.03e-17 r_max=8.10e-03 [25.0s]
+# 2026-11-17 23:10:19 disc_p 3 commit bb63265112ba5496c1432053c1d8850a8bd669b2 stokes 0199e623ac6ca65495edd84cb56d50a963d70d05
+disc 3: Hc=0.643979090473 delta=6.489e-02 N=640 ok=True beta0=1.15e-18 |g|=3.71 b=21.9 kappa=22.0 r_min=2.53e-17 r_max=3.07e-03 [25.7s]
+# 2026-11-17 23:10:49 disc_p 4 commit bb63265112ba5496c1432053c1d8850a8bd669b2 stokes 0199e623ac6ca65495edd84cb56d50a963d70d05
+disc 4: Hc=0.73664817183 delta=3.943e-02 N=640 ok=True beta0=7.69e-16 |g|=5.33 b=41.4 kappa=41.5 r_min=3.19e-14 r_max=1.13e-03 [27.1s]
+# 2026-11-17 23:11:19 disc_p 5 commit bb63265112ba5496c1432053c1d8850a8bd669b2 stokes 0199e623ac6ca65495edd84cb56d50a963d70d05
+disc 5: Hc=0.793129506136 delta=2.422e-02 N=640 ok=True beta0=2.50e-09 |g|=7.66 b=83.1 kappa=84.1 r_min=2.10e-07 r_max=3.88e-04 [30.2s]

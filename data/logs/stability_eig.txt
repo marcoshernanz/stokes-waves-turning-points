@@ -1,0 +1,32 @@
+H = 0.220000  steepness 0.035014  lam = 1.0121736361  real sigma > 0, same period: -  antiperiodic: -
+H = 0.380000  steepness 0.060479  lam = 1.0367621886  real sigma > 0, same period: -  antiperiodic: -
+H = 0.540000  steepness 0.085944  lam = 1.0756249977  real sigma > 0, same period: -  antiperiodic: -
+H = 0.700000  steepness 0.111408  lam = 1.1300186177  real sigma > 0, same period: -  antiperiodic: -
+H = 0.845000  steepness 0.134486  lam = 1.1889106073  real sigma > 0, same period: -  antiperiodic: 0.141978
+H = 0.846500  steepness 0.134725  lam = 1.1894055948  real sigma > 0, same period: -  antiperiodic: 0.146614
+H = 0.848000  steepness 0.134963  lam = 1.1898881453  real sigma > 0, same period: -  antiperiodic: 0.151370
+H = 0.849500  steepness 0.135202  lam = 1.1903571704  real sigma > 0, same period: -  antiperiodic: 0.156269
+H = 0.851000  steepness 0.135441  lam = 1.1908114696  real sigma > 0, same period: -  antiperiodic: 0.161337
+H = 0.852500  steepness 0.135680  lam = 1.1912497161  real sigma > 0, same period: -  antiperiodic: 0.166603
+H = 0.854000  steepness 0.135918  lam = 1.1916704409  real sigma > 0, same period: -  antiperiodic: 0.172103
+H = 0.855500  steepness 0.136157  lam = 1.1920720152  real sigma > 0, same period: -  antiperiodic: 0.177878
+H = 0.857000  steepness 0.136396  lam = 1.1924526309  real sigma > 0, same period: -  antiperiodic: 0.183980
+H = 0.858500  steepness 0.136635  lam = 1.1928102793  real sigma > 0, same period: 0.025846  antiperiodic: 0.190468
+H = 0.860000  steepness 0.136873  lam = 1.1931427285  real sigma > 0, same period: 0.077704  antiperiodic: 0.197420
+H = 0.861500  steepness 0.137112  lam = 1.1934475013  real sigma > 0, same period: 0.108838  antiperiodic: 0.204929
+H = 0.863000  steepness 0.137351  lam = 1.1937218540  real sigma > 0, same period: 0.134804  antiperiodic: 0.213115
+H = 0.864500  steepness 0.137589  lam = 1.1939627618  real sigma > 0, same period: 0.158499  antiperiodic: 0.222134
+H = 0.866000  steepness 0.137828  lam = 1.1941669155  real sigma > 0, same period: 0.181193  antiperiodic: 0.232189
+H = 0.867500  steepness 0.138067  lam = 1.1943307407  real sigma > 0, same period: 0.203670  antiperiodic: 0.243548
+H = 0.869000  steepness 0.138306  lam = 1.1944504575  real sigma > 0, same period: 0.226546  antiperiodic: 0.256573
+H = 0.870500  steepness 0.138544  lam = 1.1945222081  real sigma > 0, same period: 0.250412  antiperiodic: 0.271760
+H = 0.872000  steepness 0.138783  lam = 1.1945422991  real sigma > 0, same period: 0.275933  antiperiodic: 0.289795
+H = 0.873500  steepness 0.139022  lam = 1.1945076261  real sigma > 0, same period: 0.303955  antiperiodic: 0.311633
+H = 0.875000  steepness 0.139261  lam = 1.1944163812  real sigma > 0, same period: 0.335651  antiperiodic: 0.338622
+H = 0.876500  steepness 0.139499  lam = 1.1942691734  real sigma > 0, same period: 0.372772  antiperiodic: 0.372680
+H = 0.878000  steepness 0.139738  lam = 1.1940706984  real sigma > 0, same period: 0.418117  antiperiodic: 0.416636
+H = 0.879500  steepness 0.139977  lam = 1.1938320311  real sigma > 0, same period: 0.476486  antiperiodic: 0.475015
+H = 0.881000  steepness 0.140216  lam = 1.1935734096  real sigma > 0, same period: 0.556901  antiperiodic: 0.556164
+H = 0.882500  steepness 0.140454  lam = 1.1933270296  real sigma > 0, same period: 0.678948  antiperiodic: 0.678824
+H = 0.884000  steepness 0.140693  lam = 1.1931390535  real sigma > 0, same period: 0.898870  antiperiodic: 0.139737 0.898875
+H = 0.885500  steepness 0.140932  lam = 1.1930689081  real sigma > 0, same period: 0.293194 1.540089  antiperiodic: 0.302764 1.540088

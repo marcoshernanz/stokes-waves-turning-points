@@ -1,0 +1,26 @@
+$ python experiments/second_order.py --H 0.80 0.864 --n 2048
+H = 0.8: lam = 1.171210843856, tail of w = 8.4e-62, Bernoulli residual 4.0e-15, |B w'|/|w'| = 3.0e-13, min b = 0.2350
+  lam' = 0.42062718, E' = 0.10864126, 2E'/(lam' <w',w'>) = 4.914676
+  alpha = 0.02: nu/alpha^2 = 4.848842
+  alpha = 0.01: nu/alpha^2 = 4.897979
+  alpha = 0.005: nu/alpha^2 = 4.910488
+  alpha = 0.0025: nu/alpha^2 = 4.913630
+  alpha = 0.00125: nu/alpha^2 = 4.914416
+  extrapolated to alpha = 0: 4.914678
+H = 0.864: lam = 1.193886373825, tail of w = 1.1e-16, Bernoulli residual 4.2e-11, |B w'|/|w'| = 2.5e-10, min b = 0.1273
+  lam' = 0.15676631, E' = -0.02508327, 2E'/(lam' <w',w'>) = -2.238910
+  alpha = 0.02: nu/alpha^2 = -2.009285
+  alpha = 0.01: nu/alpha^2 = -2.176710
+  alpha = 0.005: nu/alpha^2 = -2.222911
+  alpha = 0.0025: nu/alpha^2 = -2.234768
+  alpha = 0.00125: nu/alpha^2 = -2.237752
+  extrapolated to alpha = 0: -2.238746
+$ python experiments/second_order.py --H 0.864 --n 2048 --dH 5e-5
+H = 0.864: lam = 1.193886373825, tail of w = 1.1e-16, Bernoulli residual 4.2e-11, |B w'|/|w'| = 2.5e-10, min b = 0.1273
+  lam' = 0.15677253, E' = -0.02508257, 2E'/(lam' <w',w'>) = -2.238758
+  alpha = 0.02: nu/alpha^2 = -2.009285
+  alpha = 0.01: nu/alpha^2 = -2.176710
+  alpha = 0.005: nu/alpha^2 = -2.222911
+  alpha = 0.0025: nu/alpha^2 = -2.234768
+  alpha = 0.00125: nu/alpha^2 = -2.237751
+  extrapolated to alpha = 0: -2.238746

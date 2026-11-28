@@ -1,0 +1,7 @@
+disc 0: Hc=0 delta=1.826e-01 N=640 ok=True beta0=5.11e-19 |g|=1.02 b=3.4 kappa=3.6 r_min=1.85e-18 r_max=6.77e-02 [48.3s]
+disc 1: Hc=0.272483834322 delta=1.534e-01 N=640 ok=True beta0=6.28e-19 |g|=1.75 b=6.8 kappa=6.8 r_min=4.27e-18 r_max=2.09e-02 [59.7s]
+disc 2: Hc=0.494360350668 delta=1.047e-01 N=640 ok=True beta0=8.55e-19 |g|=2.55 b=12.1 kappa=12.1 r_min=1.03e-17 r_max=8.10e-03 [56.4s]
+disc 3: Hc=0.643979090473 delta=6.489e-02 N=640 ok=True beta0=1.15e-18 |g|=3.71 b=21.9 kappa=22.0 r_min=2.53e-17 r_max=3.07e-03 [104.0s]
+disc 4: Hc=0.73664817183 delta=3.943e-02 N=640 ok=True beta0=7.69e-16 |g|=5.33 b=41.4 kappa=41.5 r_min=3.19e-14 r_max=1.13e-03 [100.0s]
+disc 5: Hc=0.793129506136 delta=2.422e-02 N=640 ok=True beta0=2.50e-09 |g|=7.66 b=83.1 kappa=84.1 r_min=2.10e-07 r_max=3.88e-04 [107.7s]
+disc 6: Hc=0.826879657848 delta=1.499e-02 N=2320 ok=False beta0=1.06e-05 |g|=10.9 b=176.1 kappa=180.4 r_min=nan r_max=nan [720.5s]

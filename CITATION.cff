@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Turning Points and Instability of Stokes Waves"
+authors:
+  - family-names: Hernanz
+    given-names: Marcos
+repository-code: "https://github.com/marcoshernanz/stokes-waves-turning-points"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Turning Points and Instability of Stokes Waves"
+  authors:
+    - family-names: Hernanz
+      given-names: Marcos
+  year: 2026
+  notes: "Preprint"

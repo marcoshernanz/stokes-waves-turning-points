@@ -227,7 +227,7 @@ turning point principle of this kind for viscous stars. The subharmonic instabil
 \citet{longuethiggins1978b}, and \citet{deconinck2023,deconinck2024} describe the spectrum for all periods of the
 perturbation and its recurrent structure near the highest wave. From these computations \citet{deconinck2024}
 conjecture, among other things, that the extrema of the energy and of the speed interlace and that an oval of
-unstable spectrum appears at the origin at each period doubling point. Bifurcations to waves of a multiple period were
+unstable spectrum appears at the origin at each period doubling point. Bifurcations to waves of a multiple of the period were
 found numerically by \citet{chen1980} and \citet{saffman1980}, and \citet{dyachenko2023b} computed the first three period doubling points and conjectured that they alternate with the folds. \Citet{zufiria1987} found numerically that no waves without an axis of symmetry bifurcate from the Stokes waves at their period doubling point, while such waves bifurcate from a branch of waves of six times the period. \Citet{semenova2025} followed the waves with two crests per period that bifurcate at the first two of these points. \Citet{buffoni2000b} proved that
 bifurcations to waves of large prime multiples of the period exist near the points where the Morse index changes.
 \Citet{kozlov2023,kozlov2024} proved the existence of subharmonic bifurcations for Stokes waves on finite depth
@@ -237,8 +237,8 @@ derivative of that problem. \Citet{kozlov2024} shows, under an assumption that \
 no subharmonic bifurcation occurs before this point and that subharmonic bifurcation points accumulate at it.
 Infinite depth is outside this setting, and the first bifurcation point of that formulation need not be the first
 fold of the speed at a fixed period. These theorems are therefore compatible with the fact that the first period
-doubling point lies before the first fold. \Citet{kozlov2025b} proves for stratified flows, under a further condition on the wave, that no even waves whose
-period is an odd multiple of the period exist near a Stokes wave whose second eigenvalue is positive, a local
+doubling point lies before the first fold. \Citet{kozlov2025b} proves for stratified flows, under a further condition on the wave, that near a Stokes wave
+whose second eigenvalue is positive there are no even waves whose period is an odd multiple of its period, a local
 statement similar to part (b) of \cref{cor:doubling}.
 \Cref{thm:anti,cor:doubling} locate the period doubling points on our curve, show that each is a bifurcation
 point, and confirm the alternation. \Cref{thm:energy} proves the interlacing on the curve, and \cref{thm:doubling}
@@ -2365,7 +2365,7 @@ they map real sequences to real sequences. \Cref{eq:blochpencil} is the problem 
 
 \begin{lemma}
   \label{lem:subspace}
-  Let $0<\mu<1$, let $(w,\lambda)$ be a regular solution of \cref{eq:babenko} and $c=\lambda^{1/2}$. Let
+  Let $0<\mu<1$, let $(w,\lambda)$ be a regular solution of \cref{eq:babenko} with $\lambda>0$ and $c=\lambda^{1/2}$. Let
   $V_1,\dots,V_d\in X_{\mathrm b}\times X_{\mathrm b}$ be linearly independent and let $\Sigma$ be a complex
   $d\times d$ matrix with
   \begin{equation}
@@ -3156,7 +3156,7 @@ The programs and the data are deposited in the repository
 \begin{center}
   \depositaddress
 \end{center}
-and this text describes its commit \depositcommit. The commits after it add the source and the PDF of this text and change no program and no file of the directory \texttt{data}.
+and this text describes its commit \depositcommit. The commits after it add the source and the PDF of this text, edit the file \texttt{README.md} and change no program and no file of the directory \texttt{data}.
 The certificates, the files with the bounds for each disc and the summaries are part of the repository. The certificates take about $70$
 megabytes and are in the directories \texttt{data/certs\_a},
 \texttt{data/certs\_b}, \texttt{data/certs\_p} and \texttt{data/certs\_q}. The directories \texttt{data/certs\_a}, \texttt{data/certs\_p} and \texttt{data/certs\_q} hold $102$, $8$ and $5$ certificates, of which the bounds use $100$, $6$ and $2$. The file
